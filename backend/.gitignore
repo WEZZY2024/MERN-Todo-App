@@ -1,0 +1,32 @@
+# Backend (Node + Express)
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Environment
+.env
+.env.*.local
+
+# Debug
+pids/
+*.pid
+*.seed
+
+# Build
+dist/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Coverage
+coverage/
+
+# Misc
+*.tgz

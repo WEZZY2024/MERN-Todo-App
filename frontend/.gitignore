@@ -1,0 +1,30 @@
+# Frontend (Vite + React)
+
+# Node
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# Environment
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+*.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tgz
+coverage/
